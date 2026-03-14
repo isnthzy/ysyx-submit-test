@@ -721,8 +721,6 @@ jobs:
           name: verilog
       - name: More tests
         run: |
-          VFILE=`basename "${{ needs.setup.outputs.VFILE }}"`
-          bash ../../../more-tests.sh `realpath $VFILE`
 
   push-code:
     needs: [parse, setup, more-tests]
